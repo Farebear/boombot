@@ -14,7 +14,7 @@ FACTS
   Steam          https://store.steampowered.com/app/4174360/Make_It_Reign/
   Website        https://boombott.com/make-it-reign
   Press kit      https://boombott.com/presskit
-  Contact, keys  info@boombott.com
+  Contact, keys  asfourfaris@gmail.com
 
 SHORT DESCRIPTION
 Draft an army, stack relics and enchantments, and bend the rules of battle until the game
