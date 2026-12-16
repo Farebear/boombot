@@ -6,12 +6,15 @@
     { "src": "site/**", "use": "@vercel/static" },
     { "src": "Logo/**", "use": "@vercel/static" },
     { "src": "NN-Presskit/**", "use": "@vercel/static" },
+    { "src": "MIR-Presskit/**", "use": "@vercel/static" },
     { "src": "Wildfront/**", "use": "@vercel/static" },
     { "src": "*.zip", "use": "@vercel/static" }
   ],
   "routes": [
     { "src": "/", "dest": "/site/index.html" },
-    { "src": "/presskit", "dest": "/site/presskit/niknaks.html" }
+    { "src": "/make-it-reign/?", "dest": "/site/make-it-reign.html" },
+    { "src": "/presskit/?", "dest": "/site/presskit/make-it-reign.html" },
+    { "src": "/presskit/make-it-reign/?", "dest": "/site/presskit/make-it-reign.html" },
+    { "src": "/presskit/niknaks/?", "dest": "/site/presskit/niknaks.html" }
   ]
 }
-

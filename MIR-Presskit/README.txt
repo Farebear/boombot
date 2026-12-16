@@ -1,0 +1,42 @@
+MAKE IT REIGN: PRESS KIT
+
+The most chaotic autobattler has arrived.
+
+FACTS
+  Developer      Boombot
+  Publisher      Boombot
+  Genre          Roguelike autobattler
+  Platform       Windows (Steam)
+  Release date   To be announced
+  Price          To be announced
+  Players        Single-player, PvP
+  Language       English
+  Steam          https://store.steampowered.com/app/4174360/Make_It_Reign/
+  Website        https://boombott.com/make-it-reign
+  Press kit      https://boombott.com/presskit
+  Contact, keys  info@boombott.com
+
+SHORT DESCRIPTION
+Draft an army, stack relics and enchantments, and bend the rules of battle until the game
+breaks in your favor. A roguelike about bad kings, exploding pumpkins and one babushka who
+keeps multiplying.
+
+LONGER DESCRIPTION
+Make it Reign is a roguelike autobattler. Draft an army, stack relics and enchantments until
+something breaks, then send it out to fight rival kings. The battles play themselves. The
+consequences are yours.
+
+Choose a decree before a battle and both armies have to fight under it. Make every attack
+explode. Move the war to a bridge in a storm. Make every trigger fire twice, then find the
+relic that makes it three times.
+
+Around seventy units. Over a hundred relics. Most of them should not be allowed near each other.
+
+WHAT'S IN HERE
+  Logo          The logo, transparent PNG
+  Key art       Wide art with and without the logo, 1920x1080, and the store capsules
+  Screenshots   16 shots, 1920x1080
+  GIFs          7 short loops, 560 px wide, sized for articles and posts
+  Trailer       1080p MP4, 39 seconds, with sound
+  Characters    The kings and some of the army, transparent PNGs
+  Studio        The Boombot logo

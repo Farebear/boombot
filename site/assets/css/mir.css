@@ -1,0 +1,89 @@
+/* Make it Reign: the showcase page and its press kit */
+@font-face{font-family:"New Rocker";src:url(/site/assets/mir/new-rocker.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Patrick Hand SC";src:url(/site/assets/mir/patrick.woff2) format("woff2");font-display:swap}
+:root{color-scheme:dark;--night:#1b1750;--deep:#2a2a63;--ink:#150f33;--cream:#fbf3df;--gold:#f5c443;--fire:#ff8a2b;--soft:#cfcdf0;--pad:max(5vw,16px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--night);color:var(--cream);font:17px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+img,video{max-width:100%;display:block}
+h1,h2,h3{font-family:"New Rocker",Georgia,serif;font-weight:400;line-height:1.1;margin:0;color:var(--gold);text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px)}h3{font-size:26px}
+p{margin:0 0 1em}a{color:var(--gold)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1180px;margin-inline:auto}
+.band{padding:clamp(48px,7vw,96px) var(--pad)}
+.say{font-family:"Patrick Hand SC","Trebuchet MS",sans-serif;font-size:clamp(21px,2.3vw,27px);line-height:1.35;max-width:31em}
+.mid{text-align:center;margin-inline:auto}
+
+.top{position:sticky;top:0;z-index:5;background:var(--ink);padding:8px var(--pad)}
+.top .wrap{display:flex;align-items:center;gap:6px 22px}
+.top .home{margin-right:auto;display:flex;align-items:center;min-height:44px}
+.top .home img{height:24px;width:auto}
+.top a{color:var(--cream);text-decoration:none;min-height:44px;display:flex;align-items:center}
+.top a:hover{color:var(--gold)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:8px 26px;border-radius:10px;border:3px solid var(--ink);font:400 23px/1.1 "Patrick Hand SC","Trebuchet MS",sans-serif;text-decoration:none;background:var(--cream);color:var(--ink);box-shadow:0 5px 0 var(--ink);transition:transform .1s,box-shadow .1s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 7px 0 var(--ink)}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--ink)}
+.btn.go{background:linear-gradient(#ffd766,#ff9a35)}
+.row{display:flex;flex-wrap:wrap;gap:14px 16px;margin-top:22px}
+.row.mid{justify-content:center}
+
+.hero{position:relative;background:#191552 url(/site/assets/mir/hero.webp) left top/cover;min-height:38vw;display:flex;align-items:center;padding:16px 3.5vw}
+.hero .side{margin-left:auto;width:36.5vw;text-align:center}
+.hero .logo{width:min(84%,30vw);margin:0 auto 14px}
+.hero .say{margin:0 auto;text-shadow:0 2px 0 var(--ink),0 0 16px var(--ink)}
+.hero .row{justify-content:center}
+.hero .tall{display:none}
+@media(max-width:1120px){
+ .hero{display:block;background:var(--deep);padding:0 0 36px;min-height:0}
+ .hero .tall{display:block}.hero .tall img{width:100%;height:auto}
+ .hero .side{width:auto;margin:0;padding:24px var(--pad) 0}.hero .logo{display:none}
+}
+
+.film{background:var(--ink)}
+.film video,.clip video{width:100%;height:auto;border-radius:12px;background:#000}
+.film video{aspect-ratio:16/9;border:4px solid var(--gold)}
+.play{position:relative}.play .btn{position:absolute;inset:0;margin:auto;width:max-content;height:max-content;min-height:64px;font-size:27px}
+.title{width:min(100%,860px);margin:0 auto 18px}
+.title img{width:100%;height:auto}
+.clip{max-width:1040px;margin:0 auto 34px}
+.rules{background:#3c2160}
+.kings{background:var(--deep)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.4vw,32px);max-width:1080px;margin:8px auto 0;padding:0;list-style:none}
+.cards img{width:100%;height:auto;transition:transform .18s}
+.cards li:hover img{transform:translateY(-8px) rotate(-1deg)}
+@media(max-width:620px){.cards{grid-template-columns:minmax(0,300px);justify-content:center}}
+
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:26px}
+.shots a{display:block;border-radius:8px;overflow:hidden;background:var(--ink)}
+.shots img{width:100%;height:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .25s}
+.shots a:hover img{transform:scale(1.04)}
+@media(max-width:760px){.shots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1440px);width:96vw;color:var(--cream)}
+dialog::backdrop{background:#0b0722ee}
+dialog img{width:100%;max-height:82svh;object-fit:contain}
+dialog .row{justify-content:center;margin-top:14px;padding-bottom:8px}
+
+.end{background:var(--ink);text-align:center}
+footer{padding:26px var(--pad) 40px;background:var(--ink);color:var(--soft);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px}
+
+/* press kit */
+.kit-head{background:#191552 url(/site/assets/mir/hero.webp) left 22%/cover;padding:clamp(150px,26vw,330px) var(--pad) 0}
+.kit-card{background:var(--ink);border-radius:16px 16px 0 0;padding:clamp(22px,4vw,44px);margin-bottom:0}
+.kit-card h1{font-size:clamp(34px,5vw,52px);margin-bottom:10px}
+.two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.two h2,.sec h2{margin-bottom:16px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:9px 20px;align-content:start}
+dt{color:var(--soft)}dd{margin:0;overflow-wrap:anywhere}
+.ink{background:var(--ink)}.deep{background:var(--deep)}
+.files{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:18px;margin:24px 0 0;padding:0;list-style:none}
+.files a{display:block;color:var(--cream);text-decoration:none}
+.files a:hover span{color:var(--gold);text-decoration:underline}
+.files img{width:100%;aspect-ratio:16/10;object-fit:contain;background:#120c30;border-radius:8px;margin-bottom:6px}
+.files.chars{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}.files.chars img{aspect-ratio:1;padding:10px}
+.files small{color:var(--soft);display:block;font-size:14px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+[hidden]{display:none!important}
