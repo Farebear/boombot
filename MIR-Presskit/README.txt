@@ -37,6 +37,6 @@ WHAT'S IN HERE
   Key art       Wide art with and without the logo, 1920x1080, and the store capsules
   Screenshots   16 shots, 1920x1080
   GIFs          7 short loops, 560 px wide, sized for articles and posts
-  Trailer       1080p MP4, 39 seconds, with sound
+  Trailer       1080p MP4, 53 seconds, with sound
   Characters    The kings and some of the army, transparent PNGs
   Studio        The Boombot logo
