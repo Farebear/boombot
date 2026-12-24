@@ -10,7 +10,8 @@ FACTS
   Release date   To be announced
   Price          To be announced
   Players        Single-player, PvP
-  Language       English
+  Languages      English, Simplified Chinese, German, Japanese, Korean, French,
+                 Spanish, Brazilian Portuguese and Russian
   Steam          https://store.steampowered.com/app/4174360/Make_It_Reign/
   Website        https://boombott.com/make-it-reign
   Press kit      https://boombott.com/presskit
@@ -34,9 +35,9 @@ Around seventy units. Over a hundred relics. Most of them should not be allowed 
 
 WHAT'S IN HERE
   Logo          The logo, transparent PNG
-  Key art       Wide art with and without the logo, 1920x1080, and the store capsules
-  Screenshots   16 shots, 1920x1080
-  GIFs          7 short loops, 560 px wide, sized for articles and posts
+  Key art       1920x1080, wide art with and without the logo, and store capsules
+  Screenshots   17 shots, 1920x1080
+  GIFs          8 short loops, 560 or 616 px wide, sized for articles and posts
   Trailer       1080p MP4, 53 seconds, with sound
   Characters    The kings and some of the army, transparent PNGs
   Studio        The Boombot logo

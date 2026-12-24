@@ -115,12 +115,11 @@ ul{list-style:none;margin:0;padding:0}
 .reel .side.a{right:calc(100% - 62px);}.reel .side.b{left:calc(100% - 74px)}
 
 /* decrees */
-.decrees{position:relative;background:#000;height:min(100svh,60vw);min-height:680px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:34px var(--pad) 40px;overflow:hidden;border-block:5px solid var(--line)}
-.decrees>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .3s}
-.decrees::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(#150f33cc,#150f3300 34%,#150f3300 62%,#150f33d9)}
-.decrees>*{z-index:2}.decrees>video{z-index:0}
-.decrees h2 img{width:min(640px,86vw)}
-.pills{display:flex;gap:16px;justify-content:center;width:100%;max-width:1480px}
+.decrees{position:relative;background:var(--lattice),#3a2160;padding:0 0 44px;border-block:5px solid var(--line)}
+.decrees>video{width:100%;aspect-ratio:16/9;object-fit:contain;background:var(--ink);border-bottom:5px solid var(--line)}
+.decrees h2{position:absolute;top:2vw;left:50%;translate:-50%;width:min(640px,44vw);pointer-events:none}
+.decrees h2 img{width:100%}
+.pills{display:flex;gap:18px 14px;justify-content:center;width:calc(100% - 2 * var(--pad));max-width:1600px;margin:34px auto 0}
 .pill{flex:1 1 0;display:flex;align-items:center;gap:6px;text-align:left;padding:10px 16px 10px 0;margin-left:30px;min-height:96px;background:var(--paper);color:var(--line);border:3px solid var(--line);border-radius:14px;cursor:pointer;font:400 18px/1.2 "Patrick Hand","Trebuchet MS",sans-serif;box-shadow:0 5px 0 var(--line);opacity:.82;transition:translate .15s,opacity .15s,box-shadow .15s}
 .pill b{display:block;font:400 23px/1.05 "New Rocker",Georgia,serif;margin-bottom:4px}
 .pill i{flex:none;width:62px;height:62px;margin-left:-32px;display:grid;place-items:center;background:var(--k);border:3px solid var(--line);border-radius:9px;rotate:45deg;transition:scale .15s}
@@ -199,7 +198,7 @@ footer a{min-height:44px;display:flex;align-items:center}
 .files a{display:block;color:var(--cream);text-decoration:none;line-height:1.25}
 .files .pic{display:block;position:relative;border:4px solid var(--line);border-radius:10px;background:#0f0a29;aspect-ratio:16/9;overflow:hidden;margin-bottom:8px;transition:border-color .15s}
 .files .pic img{width:100%;height:100%;object-fit:contain}
-#gifs .pic{aspect-ratio:1560/920}#gifs .pic img,#screenshots .pic img{object-fit:cover}
+#gifs .pic{aspect-ratio:1560/920}#gifs .pic img,#screenshots .pic img{object-fit:contain}
 .files .pic::after{content:"";position:absolute;right:8px;bottom:8px;width:44px;height:44px;border-radius:8px;border:3px solid var(--line);background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232b1a1c' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 4v11M6.5 10.5 12 16l5.5-5.5M5 20h14'/%3E%3C/svg%3E") center/24px no-repeat;opacity:0;translate:0 6px;transition:.15s}
 .files a:hover .pic{border-color:var(--gold)}.files a:hover .pic::after,.files a:focus-visible .pic::after{opacity:1;translate:0}
 .files small{display:block;color:var(--soft);font-size:18px}
@@ -231,7 +230,9 @@ footer a{min-height:44px;display:flex;align-items:center}
 .nn h1{font-size:40px}.nn .row{margin-top:24px}
 .plain li{padding:10px 0;border-bottom:2px dashed #ffffff2e}
 
-@media(max-width:1100px){.pills{display:grid;grid-template-columns:1fr 1fr}.files,.files.three{grid-template-columns:repeat(3,1fr)}.files.chars{grid-template-columns:repeat(4,1fr)}.shots{grid-template-columns:repeat(3,1fr)}.shots a:first-child{grid-area:span 3/span 3}}
+@media(min-width:801px) and (max-width:1399px){.pills{flex-wrap:wrap;max-width:1120px}.pill{flex:0 1 calc(33.333% - 40px)}}
+@media(min-width:801px) and (max-width:1000px){.pill{flex-basis:calc(50% - 40px)}}
+@media(max-width:1100px){.files,.files.three{grid-template-columns:repeat(3,1fr)}.files.chars{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:1300px){.reel .side.a{right:calc(100% - 110px)}.reel .side.b{left:calc(100% - 120px)}.reel .side{bottom:-60px;width:20vw}}
 @media(max-width:800px){
 body{font-size:20px}
@@ -254,9 +255,9 @@ body{font-size:20px}
 .playbtn{width:92px;height:92px}.playbtn svg{width:34px;margin-left:6px}
 .reel .side{display:none}
 .decrees{height:auto;min-height:0;display:block;background:var(--lattice),#3a2160;padding:54px var(--pad)}
-.decrees::before{display:none}
+.decrees h2{position:static;translate:none;width:min(640px,86vw);margin:auto}
 .decrees>video{position:static;height:auto;aspect-ratio:16/9;margin:22px 0 26px;border:4px solid var(--line);border-radius:10px}
-.pills{grid-template-columns:1fr;gap:14px}.pill{min-height:80px;opacity:1}.pill[aria-pressed=true]{translate:0}
+.pills{display:grid;grid-template-columns:1fr;gap:14px;margin:0;width:100%}.pill{min-height:80px;opacity:1}.pill[aria-pressed=true]{translate:0}
 .thrones{height:540px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .throne .him{height:54%}.throne{flex:0 0 84%;scroll-snap-align:center}
 .belt{zoom:.75}
@@ -268,3 +269,20 @@ dialog .btn{padding-inline:16px;font-size:21px}
 footer p{flex:1 0 60%}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.ball{opacity:1;transform:translate(0,4cqh)}.parade{left:0}}
+
+@media(min-width:801px){
+.decrees>video{max-height:calc(100svh - 88px);width:auto;max-width:100%;margin:auto;border-inline:4px solid var(--line)}
+.decrees h2{width:min(640px,44vw,74svh)}
+}
+@media(orientation:landscape) and (max-height:540px){
+.decrees h2{position:static;translate:none;margin:18px auto}
+.decrees>video{max-height:calc(100svh - 88px);width:auto;margin-inline:auto}
+}
+@media(max-width:800px){
+.mir-jump{position:static;padding-block:6px}
+.mir-jump div{justify-content:center;gap:0 16px;flex-wrap:wrap}
+.mir-jump a{font-size:19px;min-height:40px}
+}
+@media(min-width:1101px){#screenshots li:first-child{grid-area:span 2/span 2}}
+@media(min-width:801px) and (max-width:1100px){#screenshots .files{grid-template-columns:repeat(4,1fr)}#screenshots li:first-child{grid-area:span 2/span 2}}
+@media(max-width:800px){#screenshots li:first-child{grid-column:span 2}}
