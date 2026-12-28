@@ -155,7 +155,7 @@ ul{list-style:none;margin:0;padding:0}
 /* screenshots */
 .shots{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:8px}
 .shots a{border:4px solid var(--line);border-radius:10px;overflow:hidden;display:block;background:#000;transition:scale .18s,border-color .18s}
-.shots a:first-child{grid-area:span 2/span 2}
+.shots a:first-child,.shots a:nth-last-child(3){grid-area:span 2/span 2}
 .shots img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/9}
 .shots a:hover{scale:1.035;border-color:var(--gold);z-index:1}
 dialog{border:0;padding:0;background:none;max-width:none;max-height:none;width:100%;height:100%;color:var(--cream)}
@@ -264,7 +264,7 @@ body{font-size:20px}
 .thrones{height:540px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .throne .him{height:54%}.throne{flex:0 0 84%;scroll-snap-align:center}
 .belt{zoom:.75}
-.shots,.files,.files.three{grid-template-columns:1fr 1fr;gap:20px 12px}.shots{gap:10px}.shots a:first-child{grid-area:span 1/span 2}
+.shots,.files,.files.three{grid-template-columns:1fr 1fr;gap:20px 12px}.shots{gap:10px}.shots a:first-child,.shots a:nth-last-child(3){grid-area:span 1/span 2}
 .files.chars{grid-template-columns:repeat(3,1fr)}.files a{font-size:18px}.files small{font-size:16px}
 dialog .btn{padding-inline:16px;font-size:21px}
 .end{height:660px}.two,.nn,.other{grid-template-columns:1fr}.game+.game{border-left:0;border-top:5px solid var(--line)}
@@ -286,6 +286,6 @@ footer p{flex:1 0 60%}
 .mir-jump div{justify-content:center;gap:0 16px;flex-wrap:wrap}
 .mir-jump a{font-size:19px;min-height:40px}
 }
-@media(min-width:1101px){#screenshots li:first-child{grid-area:span 2/span 2}}
-@media(min-width:801px) and (max-width:1100px){#screenshots .files{grid-template-columns:repeat(4,1fr)}#screenshots li:first-child{grid-area:span 2/span 2}}
-@media(max-width:800px){#screenshots li:first-child{grid-column:span 2}}
+@media(min-width:1101px){#screenshots li:first-child,#screenshots li:nth-last-child(3){grid-area:span 2/span 2}}
+@media(min-width:801px) and (max-width:1100px){#screenshots .files{grid-template-columns:repeat(4,1fr)}#screenshots li:first-child,#screenshots li:nth-last-child(3){grid-area:span 2/span 2}}
+@media(max-width:800px){#screenshots li:first-child,#screenshots li:nth-last-child(3){grid-column:span 2}}
