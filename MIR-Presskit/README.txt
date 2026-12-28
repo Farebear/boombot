@@ -36,7 +36,7 @@ Around seventy units. Over a hundred relics. Most of them should not be allowed 
 WHAT'S IN HERE
   Logo          The logo, transparent PNG
   Key art       1920x1080, wide art with and without the logo, and store capsules
-  Screenshots   17 shots, 1920x1080
+  Screenshots   18 shots, 1920x1080
   GIFs          8 short loops, 560 or 616 px wide, sized for articles and posts
   Trailer       1080p MP4, 53 seconds, with sound
   Characters    The kings and some of the army, transparent PNGs
