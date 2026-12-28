@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="445" height="376" viewBox="0 0 445 376" preserveAspectRatio="none">
+  <!-- Beneath the commander portrait only. The blue armor lost coverage where
+       its paint was close to the color of the original studio backdrop. -->
+  <defs>
+    <radialGradient id="steel" cx=".58" cy=".35" r=".68">
+      <stop stop-color="#63728e"/>
+      <stop offset=".68" stop-color="#505e7a"/>
+      <stop offset="1" stop-color="#37435e"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#steel)" d="M18 166C40 113 65 95 103 95L150 105 145 237 15 232 16 193 23 178Z"/>
+  <ellipse fill="url(#steel)" cx="96" cy="225" rx="90" ry="50"/>
+  <ellipse fill="url(#steel)" cx="376" cy="215" rx="40" ry="41"/>
+  <ellipse fill="#3c4964" cx="173" cy="292" rx="52" ry="24"/>
+  <path fill="url(#steel)" d="M117 349Q123 319 157 321C193 319 216 338 213 359C209 378 135 378 117 363Z"/>
+  <path fill="url(#steel)" d="M272 349Q279 319 308 318C344 312 374 327 374 355C369 371 303 373 272 359Z"/>
+</svg>
