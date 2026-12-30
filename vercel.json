@@ -2,18 +2,97 @@
   "version": 2,
   "name": "boombot-games",
   "builds": [
-    { "src": "site/**", "use": "@vercel/static" },
-    { "src": "Logo/**", "use": "@vercel/static" },
-    { "src": "NN-Presskit/**", "use": "@vercel/static" },
-    { "src": "MIR-Presskit/**", "use": "@vercel/static" },
-    { "src": "Wildfront/**", "use": "@vercel/static" },
-    { "src": "*.zip", "use": "@vercel/static" }
+    {
+      "src": "site/**",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "Logo/**",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "NN-Presskit/**",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "Battle-Bonk-Presskit/**",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "Wildfront/**",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "NN-Presskit.zip",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "Battle-Bonk-Presskit.zip",
+      "use": "@vercel/static"
+    }
   ],
   "routes": [
-    { "src": "/", "dest": "/site/index.html" },
-    { "src": "/make-it-reign/?", "dest": "/site/make-it-reign.html" },
-    { "src": "/presskit/?", "dest": "/site/presskit/make-it-reign.html" },
-    { "src": "/presskit/make-it-reign/?", "dest": "/site/presskit/make-it-reign.html" },
-    { "src": "/presskit/niknaks/?", "dest": "/site/presskit/niknaks.html" }
+    {
+      "src": "/(?:site/)?make-it-reign(?:[.]html)?/?",
+      "status": 308,
+      "headers": {
+        "Location": "/battle-bonk"
+      }
+    },
+    {
+      "src": "/(?:site/)?presskit/make-it-reign(?:[.]html)?/?",
+      "status": 308,
+      "headers": {
+        "Location": "/presskit/battle-bonk"
+      }
+    },
+    {
+      "src": "/MIR-Presskit[.]zip",
+      "status": 308,
+      "headers": {
+        "Location": "/Battle-Bonk-Presskit.zip"
+      }
+    },
+    {
+      "src": "/MIR-Presskit/Logo/make-it-reign-logo[.]png",
+      "status": 308,
+      "headers": {
+        "Location": "/Battle-Bonk-Presskit/Logo/battle-bonk-logo.png"
+      }
+    },
+    {
+      "src": "/(?:MIR-Presskit/Trailer/.*|site/assets/mir/trailer-v[0-9]+-720p[.]mp4)",
+      "status": 307,
+      "headers": {
+        "Location": "/presskit/battle-bonk"
+      }
+    },
+    {
+      "src": "/MIR-Presskit/(.*)",
+      "status": 308,
+      "headers": {
+        "Location": "/Battle-Bonk-Presskit/$1"
+      }
+    },
+    {
+      "src": "/",
+      "dest": "/site/index.html"
+    },
+    {
+      "src": "/battle-bonk/?",
+      "dest": "/site/battle-bonk.html"
+    },
+    {
+      "src": "/presskit/?",
+      "dest": "/site/presskit/battle-bonk.html"
+    },
+    {
+      "src": "/presskit/battle-bonk/?",
+      "dest": "/site/presskit/battle-bonk.html"
+    },
+    {
+      "src": "/presskit/niknaks/?",
+      "dest": "/site/presskit/niknaks.html"
+    }
   ]
 }
