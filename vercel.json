@@ -11,19 +11,7 @@
       "use": "@vercel/static"
     },
     {
-      "src": "NN-Presskit/**",
-      "use": "@vercel/static"
-    },
-    {
       "src": "Battle-Bonk-Presskit/**",
-      "use": "@vercel/static"
-    },
-    {
-      "src": "Wildfront/**",
-      "use": "@vercel/static"
-    },
-    {
-      "src": "NN-Presskit.zip",
       "use": "@vercel/static"
     },
     {
@@ -89,10 +77,6 @@
     {
       "src": "/presskit/battle-bonk/?",
       "dest": "/site/presskit/battle-bonk.html"
-    },
-    {
-      "src": "/presskit/niknaks/?",
-      "dest": "/site/presskit/niknaks.html"
     }
   ]
 }
