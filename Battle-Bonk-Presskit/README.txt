@@ -3,8 +3,8 @@ BATTLE BONK: PRESS KIT
 The most chaotic autobattler has arrived.
 
 FACTS
-  Developer      Boombot
-  Publisher      Boombot
+  Developer      sunburst
+  Publisher      sunburst
   Genre          Roguelike autobattler
   Platform       Windows (Steam)
   Release date   To be announced
@@ -40,4 +40,4 @@ WHAT'S IN HERE
   Screenshots   18 shots, 1920x1080
   GIFs          8 short loops, 560 or 616 px wide, sized for articles and posts
   Characters    The kings and some of the army, transparent PNGs
-  Studio        The Boombot logo
+  Studio        The sunburst logo
