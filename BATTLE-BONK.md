@@ -1,4 +1,4 @@
-# Battle Bonk for Boombot
+# Battle Bonk for sunburst
 
 The game lives at `/battle-bonk`. The press page lives at `/presskit/battle-bonk` and still serves `/presskit`. The previous game, press, logo and archive URLs redirect in vercel.json. The new public ZIP is `/Battle-Bonk-Presskit.zip`. The old press folder, ZIP and trailer videos remain on disk for reference. Deployment exclusions are in .vercelignore. Old video links temporarily point to the press page.
 

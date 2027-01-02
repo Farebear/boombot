@@ -1,4 +1,4 @@
-/* Boombot: the home page, Battle Bonk and the press kits */
+/* sunburst: the home page, Battle Bonk and the press kits */
 @font-face{font-family:"New Rocker";src:url(/site/assets/mir/new-rocker.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Patrick Hand SC";src:url(/site/assets/mir/patrick.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Patrick Hand";src:url(/site/assets/mir/patrick-body.woff2) format("woff2");font-display:swap}
@@ -28,9 +28,7 @@ ul{list-style:none;margin:0;padding:0}
 .top a{color:var(--cream);text-decoration:none;font:400 22px/1 "Patrick Hand SC","Trebuchet MS",sans-serif;display:flex;align-items:center;min-height:44px;white-space:nowrap}
 .top nav>a:not(.home,.btn):hover{color:var(--gold)}
 .top .home{margin-right:auto;gap:10px}
-.top .home img:first-child{height:44px;width:auto;transition:rotate .25s}
-.top .home img+img{height:25px;width:auto}
-.top .home:hover img:first-child{rotate:-14deg}
+.top .home img{height:60px;width:auto;image-rendering:pixelated}
 .top .btn{min-height:44px;padding:4px 18px;font-size:21px;color:var(--line);box-shadow:0 3px 0 var(--line)}
 
 /* cloth buttons, as in the game */
@@ -45,7 +43,23 @@ ul{list-style:none;margin:0;padding:0}
 /* Keep the complete approved composition visible at every width. */
 .scene{background:var(--lattice),var(--night);text-align:center}
 .scene picture,.scene picture img{display:block;width:100%}
-.scene picture{max-width:1831px;margin:auto}
+.scene picture{margin:auto}
+.scene.hero,.scene.kit{
+ display:grid;align-items:center;justify-content:center;
+ grid-template-columns:min(44vw,65svh,680px) min(43vw,590px);
+ gap:5vw;padding:clamp(28px,5vh,64px) var(--pad);
+ background:radial-gradient(ellipse at 24% 60%,#b437523d,transparent 55%),var(--lattice),linear-gradient(135deg,#301a46,#151036);
+}
+.scene picture{border-radius:18px;overflow:hidden;box-shadow:0 0 0 2px #fbbc6655,0 20px 40px #07041e70}
+.scene:is(.hero,.kit) .say{padding:0;flex-direction:column;gap:24px}
+.scene .say .tag,.scene.kit h1{font:400 clamp(38px,4.4vw,72px)/1.06 "New Rocker",Georgia,serif;color:var(--gold);text-wrap:balance}
+.scene .intro{max-width:28em;margin:0;font-size:clamp(21px,1.85vw,29px);line-height:1.35;text-wrap:balance}
+@media(max-width:760px){
+ .scene.hero,.scene.kit{grid-template-columns:100%;gap:24px;padding:0 0 34px}
+ .scene picture{width:min(100%,440px);border-radius:0}
+ .scene:is(.hero,.kit) .say{padding-inline:16px;gap:18px}
+ .scene .say .tag,.scene.kit h1{font-size:clamp(30px,7vw,40px)}
+}
 .scene .say{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:18px 4vw;padding:20px var(--pad) 26px}
 .scene .row{justify-content:center;gap:14px}
 .scene .btn{white-space:nowrap}
@@ -139,7 +153,7 @@ dialog .row{flex-wrap:nowrap;padding-bottom:8px}
 /* the end */
 footer{background:var(--ink);padding:34px var(--pad);border-top:5px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 30px}
-footer .mark{height:72px;width:auto}
+footer .mark{height:88px;width:auto;image-rendering:pixelated}
 footer p{margin:0 auto 0 0;font-size:19px;color:var(--soft);line-height:1.35}
 footer a{min-height:44px;display:flex;align-items:center}
 
@@ -177,34 +191,13 @@ footer a{min-height:44px;display:flex;align-items:center}
 .files.chars img{transition:scale .2s}.files.chars a:hover img{scale:1.08}
 .hello{display:flex;flex-wrap:wrap;gap:30px 60px;align-items:center;justify-content:space-between}
 
-/* home */
-.other{display:grid;grid-template-columns:1fr 1fr;border-top:5px solid var(--line)}
-.game{position:relative;display:flex;flex-direction:column;background:var(--k)}
-.game+.game{border-left:5px solid var(--line)}
-.game .pic{display:block;overflow:hidden;border-bottom:5px solid var(--line);aspect-ratio:16/9;position:relative}
-.game .pic>img:first-child{width:100%;height:100%;object-fit:cover;object-position:var(--at,50%);transition:scale .5s}
-.game .pic:hover>img:first-child{scale:1.04}
-.game .pic .name{position:absolute;left:50%;top:7%;translate:-50% 0;width:56%}
-.game .txt{padding:34px clamp(22px,4vw,64px) 48px;display:flex;flex-direction:column;flex:1;gap:4px}
-.game h2{font-size:clamp(36px,3.6vw,52px);color:#fff}
-.game .kind{font-family:"Patrick Hand SC","Trebuchet MS",sans-serif;color:var(--t);margin-bottom:10px}
-.game .row{margin-top:auto;padding-top:12px}
-
-/* NikNaks' kit */
-.nn{background:#3a1f66;display:grid;grid-template-columns:1.2fr 1fr;border-bottom:5px solid var(--line)}
-.nn>img{width:100%;height:100%;object-fit:cover}
-.nn .txt{padding:clamp(34px,5vw,80px) var(--pad)}
-.nn h1 img{width:min(420px,100%);margin-bottom:8px}
-.nn h1{font-size:40px}.nn .row{margin-top:24px}
-.plain li{padding:10px 0;border-bottom:2px dashed #ffffff2e}
-
 @media(min-width:801px) and (max-width:1399px){.pills{flex-wrap:wrap;max-width:1120px}.pill{flex:0 1 calc(33.333% - 40px)}}
 @media(min-width:801px) and (max-width:1000px){.pill{flex-basis:calc(50% - 40px)}}
 @media(max-width:1100px){.files,.files.three{grid-template-columns:repeat(3,1fr)}.files.chars{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:1300px){.reel .side.a{right:calc(100% - 110px)}.reel .side.b{left:calc(100% - 120px)}.reel .side{bottom:-60px;width:20vw}}
 @media(max-width:800px){
 body{font-size:20px}
-.top nav{gap:16px}.top .hide{display:none}.top .home img:first-child{height:38px}.top .home img+img{height:20px}
+.top nav{gap:16px}.top .hide{display:none}.top .home img{height:52px}
 .btn{font-size:24px;padding-inline:24px}.top .btn{font-size:19px;padding-inline:14px}
 .field{zoom:.68}
 .playbtn{width:92px;height:92px}.playbtn svg{width:34px;margin-left:6px}
@@ -219,7 +212,7 @@ body{font-size:20px}
 .shots,.files,.files.three{grid-template-columns:1fr 1fr;gap:20px 12px}.shots{gap:10px}.shots a:first-child,.shots a:nth-last-child(3){grid-area:span 1/span 2}
 .files.chars{grid-template-columns:repeat(3,1fr)}.files a{font-size:18px}.files small{font-size:16px}
 dialog .btn{padding-inline:16px;font-size:21px}
-.two,.nn,.other{grid-template-columns:1fr}.game+.game{border-left:0;border-top:5px solid var(--line)}
+.two{grid-template-columns:1fr}
 .sheet{padding:18px 20px}.sheet dt{padding-right:18px}
 footer p{flex:1 0 60%}
 }
